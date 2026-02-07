@@ -14,7 +14,7 @@
     }
   },
   "dependencies": {
-    "@hotwired/turbo": "7.0.0-rc.1",
+    "@hotwired/turbo": "8.0.21",
     "@sendgrid/mail": "7.4.6",
     "mathjax": "3.2.0",
     "node-fetch": "2.6.1",
