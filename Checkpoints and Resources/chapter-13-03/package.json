@@ -13,7 +13,7 @@
     }
   },
   "dependencies": {
-    "@sendgrid/mail": "7.4.6",
+    "@sendgrid/mail": "8.1.6",
     "mathjax": "3.2.0",
     "node-fetch": "2.6.1",
     "stripe": "8.169.0"
